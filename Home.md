@@ -41,16 +41,11 @@ Acesse: **http://localhost:3000**
 
 ## 🏗️ Arquitetura
 
-```
-┌─────────────┐     ┌─────────────┐     ┌─────────────┐
-│   Frontend  │────▶│   Backend   │───▶│    Banco    │
-│  (Next.js)  │     │   (Java)    │     │   (MySQL)   │
-└─────────────┘     └──────┬──────┘     └─────────────┘
-                           │
-                    ┌──────▼──────┐
-                    │    API      │
-                    │   Externa   │
-                    └─────────────┘
+```mermaid
+flowchart LR
+    A[Frontend Next.js] --> B[Backend Java]
+    B --> C[Banco MySQL]
+    B --> D[API Externa]
 ```
 
 ### Camadas
