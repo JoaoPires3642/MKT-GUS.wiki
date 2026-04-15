@@ -43,13 +43,13 @@ Acesse: **http://localhost:3000**
 
 ```
 ┌─────────────┐     ┌─────────────┐     ┌─────────────┐
-│   Frontend  │────▶│   Backend   │────▶│    Banco    │
+│   Frontend  │────▶│   Backend   │───▶│    Banco    │
 │  (Next.js)  │     │   (Java)    │     │   (MySQL)   │
 └─────────────┘     └──────┬──────┘     └─────────────┘
                            │
                     ┌──────▼──────┐
-                    │  Mercado     │
-                    │  Livre API  │
+                    │    API      │
+                    │   Externa   │
                     └─────────────┘
 ```
 
@@ -119,5 +119,3 @@ Principais tabelas:
 ---
 
 ## 📝 Licença
-
-Projeto acadêmico - 3º Semestre
